@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Youssef 💙</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-dot"></div>
+<div id="stars"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<!-- Music Button -->
+<button id="music-btn" onclick="toggleMusic()">
+  <span class="music-icon">🎵</span>
+  <span id="music-label">Lel Sahab</span>
+</button>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-badge">✨ To Youssef, the best friend I could ever have ✨</div>
+  <h1 class="hero-title">Youssef 💙</h1>
+  <p class="hero-sub">
+    Some people walk into your life and change everything...<br>
+    You were that person for me. 💙
+  </p>
+  <button class="hero-cta" onclick="document.getElementById('gallery-section').scrollIntoView({behavior:'smooth'})">
+    Explore Our Memories ↓
+  </button>
+  <div class="scroll-hint">
+    <div class="scroll-arrow"></div>
+    <span>scroll down</span>
+  </div>
+</section>
+
+<!-- ===== COUNTER ===== -->
+<section id="counter-section">
+  <div class="section-label">⏱️ Friendship Counter</div>
+  <h2 class="section-title fade-up">From day one until now</h2>
+  <div class="counter-grid">
+    <div class="counter-card fade-up">
+      <span class="counter-num" id="cnt-days">0</span>
+      <span class="counter-label">days of friendship</span>
+    </div>
+    <div class="counter-card fade-up">
+      <span class="counter-num" id="cnt-weeks">0</span>
+      <span class="counter-label">weeks of laughter</span>
+    </div>
+    <div class="counter-card fade-up">
+      <span class="counter-num" id="cnt-months">0</span>
+      <span class="counter-label">months of memories</span>
+    </div>
+    <div class="counter-card fade-up">
+      <span class="counter-num" id="cnt-moments">∞</span>
+      <span class="counter-label">unforgettable moments</span>
+    </div>
+  </div>
+  <div class="friendship-quote fade-up">
+    A real friend isn't the one you see every day...<br>
+    It's the one who, no matter how much time passes, never feels like a stranger. ❤️
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery-section">
+  <div class="section-label" style="text-align:center">📸 Memory Album</div>
+  <h2 class="section-title fade-up" style="text-align:center">Our Moments Together</h2>
+  <div class="divider"></div>
+  <br>
+  <div class="gallery-grid" id="gallery-grid"></div>
+</section>
+
+<!-- ===== MEMORIES ===== -->
+<section id="memories-section">
+  <div class="section-label" style="text-align:center">🎵 Memory Sounds</div>
+  <h2 class="section-title fade-up" style="text-align:center">Sounds that take you back</h2>
+  <div class="divider"></div>
+  <br>
+  <p style="text-align:center;color:rgba(255,255,255,0.5);margin-bottom:40px;font-size:0.95rem;">Each sound carries a memory... press play and let it wash over you 🌊</p>
+  <div class="memories-grid" id="memories-grid"></div>
+</section>
+
+<!-- ===== FINAL ===== -->
+<section id="final-section">
+  <div class="final-card fade-up">
+    <span class="final-emoji">💙</span>
+    <h2 class="final-title">Thank you for being you</h2>
+    <p class="final-text">
+      From the very first day of uni until now...<br>
+      Every single day with you has been better than the last.<br>
+      May God keep you by my side always, Youssef 🤍
+    </p>
+    <div class="final-signature">— Your friend, forever 🌟</div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+  <button id="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
